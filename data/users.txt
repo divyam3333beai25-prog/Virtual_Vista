@@ -1,0 +1,3 @@
+U100|admin|admin123|admin@virtualvista.com|ADMIN|Tourism Operations
+U101|rahul|rahul123|rahul@gmail.com|USER|
+U102|priya|priya123|priya@gmail.com|USER|
